@@ -2513,3 +2513,35 @@ textarea.form-control {
     grid-column: span 1;
   }
 }
+
+
+/* Dedicated Streamlit Live Demo Button */
+.btn-devsil-demo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  background: linear-gradient(135deg, #FF4B4B 0%, #FF8533 100%);
+  color: #ffffff !important;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 14px rgba(255, 75, 75, 0.35);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+.btn-devsil-demo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255, 75, 75, 0.55);
+  filter: brightness(1.12);
+  color: #ffffff !important;
+}
+.btn-devsil-demo svg {
+  width: 15px;
+  height: 15px;
+  stroke: #ffffff;
+}

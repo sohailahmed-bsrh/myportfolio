@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Fire and Smoke Detection Demo</title>
+  <desc id="desc">A dark computer vision interface with a fire scene, detection box, and model output panel.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#312238"/></linearGradient>
+    <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#e84a29"/><stop offset=".52" stop-color="#ff8c35"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+    <linearGradient id="smoke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8893a8" stop-opacity=".82"/><stop offset="1" stop-color="#49566b" stop-opacity=".22"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="960" height="600" rx="34" fill="url(#bg)"/>
+  <circle cx="760" cy="122" r="170" fill="#fb673b" opacity=".09"/>
+  <rect x="64" y="58" width="832" height="484" rx="25" fill="#151d2a" stroke="#718096" stroke-opacity=".34"/>
+  <path d="M64 89a31 31 0 0 1 31-31h770a31 31 0 0 1 31 31v41H64z" fill="#202b3b"/>
+  <circle cx="102" cy="95" r="7" fill="#ff6c57"/><circle cx="126" cy="95" r="7" fill="#ffbd66"/><circle cx="150" cy="95" r="7" fill="#70d8b6"/>
+  <text x="184" y="101" fill="#c8d2e1" font-family="Inter,Segoe UI,sans-serif" font-size="15" letter-spacing="2">VISION MONITOR / INFERENCE</text>
+  <rect x="96" y="160" width="510" height="320" rx="17" fill="#242d38"/>
+  <circle cx="370" cy="347" r="116" fill="#ff6b32" opacity=".2" filter="url(#blur)"/>
+  <path d="M96 396h510v84H96z" fill="#1d2732"/>
+  <path d="M96 396h510v14H96z" fill="#303744"/>
+  <path d="M282 405c-27-41 2-83 25-111 0 34 20 43 20 62 24-26 27-62 43-97 48 43 66 92 45 146z" fill="url(#flame)"/>
+  <path d="M337 405c-12-23 4-47 19-63 2 18 14 22 12 37 14-12 18-31 20-44 25 26 27 49 15 70z" fill="#fff0a8" opacity=".95"/>
+  <path d="M321 291c-31-24-15-62 10-75 27-14 21-42 13-58 45 22 59 63 39 94-14 21-38 28-62 39z" fill="url(#smoke)" opacity=".86"/>
+  <rect x="248" y="214" width="186" height="217" rx="7" fill="none" stroke="#62e6c4" stroke-width="3" stroke-dasharray="11 7"/>
+  <rect x="248" y="187" width="168" height="28" rx="7" fill="#1a9e80"/>
+  <text x="261" y="206" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="13" font-weight="700">FIRE · 0.91 CONFIDENCE</text>
+  <rect x="637" y="160" width="227" height="320" rx="17" fill="#1c2736" stroke="#708096" stroke-opacity=".25"/>
+  <text x="663" y="198" fill="#f1f5f9" font-family="Inter,Segoe UI,sans-serif" font-size="19" font-weight="700">Detection summary</text>
+  <text x="663" y="226" fill="#98a8bc" font-family="Inter,Segoe UI,sans-serif" font-size="13">Illustrative interface graphic</text>
+  <rect x="663" y="250" width="174" height="78" rx="12" fill="#2a3545"/>
+  <text x="680" y="278" fill="#a9b8cb" font-family="Inter,Segoe UI,sans-serif" font-size="13">Objects found</text>
+  <text x="680" y="312" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="29" font-weight="700">02</text>
+  <rect x="663" y="343" width="174" height="10" rx="5" fill="#394657"/>
+  <rect x="663" y="343" width="143" height="10" rx="5" fill="#f17842"/>
+  <text x="663" y="382" fill="#dce5ef" font-family="Inter,Segoe UI,sans-serif" font-size="14">Confidence threshold</text>
+  <text x="663" y="408" fill="#ffba7b" font-family="Inter,Segoe UI,sans-serif" font-size="17" font-weight="700">0.40</text>
+  <rect x="663" y="432" width="174" height="27" rx="8" fill="#293b48"/>
+  <circle cx="679" cy="445" r="5" fill="#61d6b5"/><text x="692" y="450" fill="#d3e2e8" font-family="Inter,Segoe UI,sans-serif" font-size="12">Image + video workflow</text>
+  <text x="96" y="515" fill="#98a8bc" font-family="Inter,Segoe UI,sans-serif" font-size="13" letter-spacing="1.4">YOLO · STREAMLIT · COMPUTER VISION</text>
+</svg>

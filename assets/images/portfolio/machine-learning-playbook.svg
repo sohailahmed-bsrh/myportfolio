@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Machine Learning Playbook</title>
+  <desc id="desc">A dark indigo analytics workspace with a glowing model pipeline and data chart.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10192e"/><stop offset="1" stop-color="#1f3260"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#243a66"/><stop offset="1" stop-color="#182745"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4ce1d2"/><stop offset="1" stop-color="#8a8bff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="960" height="600" rx="34" fill="url(#bg)"/>
+  <circle cx="800" cy="80" r="190" fill="#4e60ba" opacity=".12"/>
+  <circle cx="150" cy="590" r="210" fill="#33c9c1" opacity=".08"/>
+  <rect x="72" y="68" width="816" height="464" rx="26" fill="#111d35" stroke="#7083b7" stroke-opacity=".32"/>
+  <rect x="72" y="68" width="816" height="54" rx="26" fill="#182744"/>
+  <path d="M72 96a28 28 0 0 1 28-28h760a28 28 0 0 1 28 28v26H72z" fill="#182744"/>
+  <circle cx="108" cy="95" r="7" fill="#ff7181"/><circle cx="132" cy="95" r="7" fill="#f5c15b"/><circle cx="156" cy="95" r="7" fill="#51d7ae"/>
+  <text x="190" y="101" fill="#b8c6e4" font-family="Inter,Segoe UI,sans-serif" font-size="15" letter-spacing="2">MODEL LAB / NOTEBOOK 07</text>
+  <text x="118" y="176" fill="#f4f7ff" font-family="Inter,Segoe UI,sans-serif" font-size="34" font-weight="700">Machine Learning</text>
+  <text x="118" y="205" fill="#9fb0d0" font-family="Inter,Segoe UI,sans-serif" font-size="17">From clean data to reliable model evaluation</text>
+  <rect x="118" y="242" width="400" height="222" rx="18" fill="url(#card)" stroke="#8195c5" stroke-opacity=".3"/>
+  <text x="144" y="278" fill="#dbe6ff" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="600">Validation score</text>
+  <text x="144" y="326" fill="#ffffff" font-family="Inter,Segoe UI,sans-serif" font-size="38" font-weight="700">0.94</text>
+  <text x="257" y="324" fill="#6fe3cb" font-family="Inter,Segoe UI,sans-serif" font-size="14">illustrative</text>
+  <path d="M145 425h345M145 384h345M145 343h345" stroke="#a6b6d8" stroke-opacity=".12"/>
+  <path d="M150 418 196 399 239 410 282 367 326 379 374 331 413 345 463 301 490 315" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <g fill="#72dfd3" stroke="#162642" stroke-width="4"><circle cx="196" cy="399" r="6"/><circle cx="282" cy="367" r="6"/><circle cx="374" cy="331" r="6"/><circle cx="463" cy="301" r="6"/></g>
+  <rect x="548" y="242" width="296" height="222" rx="18" fill="#172744" stroke="#8195c5" stroke-opacity=".3"/>
+  <text x="576" y="279" fill="#dbe6ff" font-family="Inter,Segoe UI,sans-serif" font-size="16" font-weight="600">Workflow</text>
+  <g font-family="Inter,Segoe UI,sans-serif" font-size="15" fill="#d4def5">
+    <rect x="576" y="302" width="238" height="35" rx="10" fill="#243b62"/><circle cx="596" cy="319" r="6" fill="#58d9c6"/><text x="615" y="325">Prepare &amp; validate</text>
+    <rect x="576" y="350" width="238" height="35" rx="10" fill="#243b62"/><circle cx="596" cy="367" r="6" fill="#8e9cff"/><text x="615" y="373">Train model pipeline</text>
+    <rect x="576" y="398" width="238" height="35" rx="10" fill="#243b62"/><circle cx="596" cy="415" r="6" fill="#f2bd68"/><text x="615" y="421">Compare &amp; explain</text>
+  </g>
+  <text x="118" y="497" fill="#91a4ca" font-family="Inter,Segoe UI,sans-serif" font-size="13" letter-spacing="1.4">PYTHON · SCIKIT-LEARN · JUPYTER</text>
+</svg>
